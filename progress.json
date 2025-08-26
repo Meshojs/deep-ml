@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:23:25.623Z",
+  "generated_at": "2026-12-13T14:23:28.615Z",
   "items": {
     "problem:43": {
       "kind": "problem",
@@ -401,6 +401,32 @@
       "last_pushed_at": "2025-08-24T14:28:41.278Z",
       "language": "python",
       "lines": 5
+    },
+    "problem:35": {
+      "kind": "problem",
+      "id": "35",
+      "title": "Convert Vector to Diagonal Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/35",
+      "path": "problems/0035-convert-vector-to-diagonal-matrix",
+      "first_solved_at": "2025-08-26T10:29:48.103Z",
+      "last_pushed_at": "2025-08-26T10:29:48.103Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:24": {
+      "kind": "problem",
+      "id": "24",
+      "title": "Single Neuron",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/24",
+      "path": "problems/0024-single-neuron",
+      "first_solved_at": "2025-08-26T11:19:27.414Z",
+      "last_pushed_at": "2025-08-26T11:19:27.414Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
