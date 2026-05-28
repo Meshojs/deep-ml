@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:23:28.615Z",
+  "generated_at": "2026-12-13T14:23:30.803Z",
   "items": {
     "problem:43": {
       "kind": "problem",
@@ -427,6 +427,45 @@
       "last_pushed_at": "2025-08-26T11:19:27.414Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:14": {
+      "kind": "problem",
+      "id": "14",
+      "title": "Linear Regression Using Normal Equation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/14",
+      "path": "problems/0014-linear-regression-using-normal-equation",
+      "first_solved_at": "2026-05-28T10:53:50.586Z",
+      "last_pushed_at": "2026-05-28T10:53:50.586Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:10": {
+      "kind": "problem",
+      "id": "10",
+      "title": "Calculate Covariance Matrix",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/10",
+      "path": "problems/0010-calculate-covariance-matrix",
+      "first_solved_at": "2026-05-28T10:58:22.494Z",
+      "last_pushed_at": "2026-05-28T10:58:22.494Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:15": {
+      "kind": "problem",
+      "id": "15",
+      "title": "Linear Regression Using Gradient Descent",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/15",
+      "path": "problems/0015-linear-regression-using-gradient-descent",
+      "first_solved_at": "2026-05-28T11:30:29.464Z",
+      "last_pushed_at": "2026-05-28T11:30:29.464Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
