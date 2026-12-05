@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:23:35.550Z",
+  "generated_at": "2026-12-13T14:23:38.439Z",
   "items": {
     "problem:43": {
       "kind": "problem",
@@ -820,6 +820,93 @@
       "last_pushed_at": "2026-12-04T20:08:18.600Z",
       "language": "python",
       "lines": 10
+    },
+    "intuition:walk-downhill": {
+      "kind": "intuition",
+      "id": "walk-downhill",
+      "title": "Walk downhill",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/walk-downhill",
+      "path": "intuition/walk-downhill-walk-downhill",
+      "first_solved_at": "2026-12-05T07:16:06.791Z",
+      "last_pushed_at": "2026-12-05T07:16:06.791Z",
+      "language": "python",
+      "lines": 3
+    },
+    "problem:214": {
+      "kind": "problem",
+      "id": "214",
+      "title": "Chain Rule for Composite Functions",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/214",
+      "path": "problems/0214-chain-rule-for-composite-functions",
+      "first_solved_at": "2026-12-05T07:21:42.102Z",
+      "last_pushed_at": "2026-12-05T07:21:42.102Z",
+      "language": "python",
+      "lines": 16
+    },
+    "problem:104": {
+      "kind": "problem",
+      "id": "104",
+      "title": "Binary Classification with Logistic Regression",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/104",
+      "path": "problems/0104-binary-classification-with-logistic-regression",
+      "first_solved_at": "2026-12-05T07:51:45.483Z",
+      "last_pushed_at": "2026-12-05T07:51:45.483Z",
+      "language": "python",
+      "lines": 22
+    },
+    "problem:1058": {
+      "kind": "problem",
+      "id": "1058",
+      "title": "Random Train/Validation/Test Split with Shuffling",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1058",
+      "path": "problems/1058-random-train-validation-test-split-with-shuffling",
+      "first_solved_at": "2026-12-05T08:21:00.476Z",
+      "last_pushed_at": "2026-12-05T08:21:00.476Z",
+      "language": "python",
+      "lines": 20
+    },
+    "math:3": {
+      "kind": "math",
+      "id": "3",
+      "title": "Neural Network Derivatives",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/3",
+      "path": "math/0003-neural-network-derivatives",
+      "first_solved_at": "2026-12-05T17:52:59.547Z",
+      "last_pushed_at": "2026-12-05T17:52:59.547Z"
+    },
+    "math:4": {
+      "kind": "math",
+      "id": "4",
+      "title": "Backpropagation and the Chain Rule",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/4",
+      "path": "math/0004-backpropagation-and-the-chain-rule",
+      "first_solved_at": "2026-12-05T17:58:35.193Z",
+      "last_pushed_at": "2026-12-05T17:58:35.193Z"
+    },
+    "problem:217": {
+      "kind": "problem",
+      "id": "217",
+      "title": "Derivatives of Activation Functions",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/217",
+      "path": "problems/0217-derivatives-of-activation-functions",
+      "first_solved_at": "2026-12-05T18:23:42.957Z",
+      "last_pushed_at": "2026-12-05T18:23:42.957Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
