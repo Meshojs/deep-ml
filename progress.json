@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:34:23.583Z",
+  "generated_at": "2026-12-08T13:39:39.897Z",
   "items": {
     "problem:43": {
       "kind": "problem",
@@ -39,6 +39,19 @@
       "last_pushed_at": "2026-12-08T13:34:22.517Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:45": {
+      "kind": "problem",
+      "id": "45",
+      "title": "Linear Kernel Function",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/45",
+      "path": "problems/0045-linear-kernel-function",
+      "first_solved_at": "2026-12-08T13:39:38.892Z",
+      "last_pushed_at": "2026-12-08T13:39:38.892Z",
+      "language": "python",
+      "lines": 4
     }
   }
 }
