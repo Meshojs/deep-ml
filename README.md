@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**12** solved · 12 problems · 0 labs · 0 math · 0 intuition
+**13** solved · 13 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -22,6 +22,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [One SGD Update Step](https://www.deep-ml.com/problems/1234) | easy | 2026-12-09 | [solution](problems/1234-one-sgd-update-step) |
 | [Save and Load Model Weights with state_dict](https://www.deep-ml.com/problems/888) | easy | 2026-12-08 | [solution](problems/0888-save-and-load-model-weights-with-state-dict) |
 | [Implementing a Simple RNN](https://www.deep-ml.com/problems/54) | medium | 2026-12-10 | [solution](problems/0054-implementing-a-simple-rnn) |
+| [K-Means Clustering](https://www.deep-ml.com/problems/17) | medium | 2026-12-12 | [solution](problems/0017-k-means-clustering) |
 | [Solve Linear Equations using Jacobi Method](https://www.deep-ml.com/problems/11) | medium | 2026-12-12 | [solution](problems/0011-solve-linear-equations-using-jacobi-method) |
 | [Singular Value Decomposition (SVD) of 2x2 Matrix](https://www.deep-ml.com/problems/12) | hard | 2026-12-08 | [solution](problems/0012-singular-value-decomposition-svd-of-2x2-matrix) |
 
