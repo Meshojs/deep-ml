@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:24:56.368Z",
+  "generated_at": "2026-12-13T08:35:48.092Z",
   "items": {
     "problem:43": {
       "kind": "problem",
@@ -169,6 +169,17 @@
       "last_pushed_at": "2026-12-12T10:24:53.910Z",
       "language": "python",
       "lines": 35
+    },
+    "math:623": {
+      "kind": "math",
+      "id": "623",
+      "title": "Logarithmic Differentiation: The Derivative and Domain of x^x",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/623",
+      "path": "math/0623-logarithmic-differentiation-the-derivative-and-domain-of-x-x",
+      "first_solved_at": "2026-12-13T08:35:46.787Z",
+      "last_pushed_at": "2026-12-13T08:35:46.787Z"
     }
   }
 }
