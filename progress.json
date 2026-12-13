@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:02:56.329Z",
+  "generated_at": "2026-12-13T19:24:39.275Z",
   "items": {
     "problem:43": {
       "kind": "problem",
@@ -1115,6 +1115,19 @@
       "last_pushed_at": "2026-12-13T19:02:54.482Z",
       "language": "python",
       "lines": 36
+    },
+    "problem:757": {
+      "kind": "problem",
+      "id": "757",
+      "title": "Fill-in-the-Middle Document Transformation",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/757",
+      "path": "problems/0757-fill-in-the-middle-document-transformation",
+      "first_solved_at": "2026-12-13T19:24:37.480Z",
+      "last_pushed_at": "2026-12-13T19:24:37.480Z",
+      "language": "python",
+      "lines": 35
     }
   }
 }
