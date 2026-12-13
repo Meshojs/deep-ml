@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:35:48.092Z",
+  "generated_at": "2026-12-13T09:16:35.555Z",
   "items": {
     "problem:43": {
       "kind": "problem",
@@ -180,6 +180,19 @@
       "path": "math/0623-logarithmic-differentiation-the-derivative-and-domain-of-x-x",
       "first_solved_at": "2026-12-13T08:35:46.787Z",
       "last_pushed_at": "2026-12-13T08:35:46.787Z"
+    },
+    "problem:47": {
+      "kind": "problem",
+      "id": "47",
+      "title": "Implement Gradient Descent Variants with MSE Loss",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/47",
+      "path": "problems/0047-implement-gradient-descent-variants-with-mse-loss",
+      "first_solved_at": "2026-12-13T09:16:34.097Z",
+      "last_pushed_at": "2026-12-13T09:16:34.097Z",
+      "language": "python",
+      "lines": 53
     }
   }
 }
