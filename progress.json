@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:30:19.873Z",
+  "generated_at": "2026-12-13T14:35:57.040Z",
   "items": {
     "problem:43": {
       "kind": "problem",
@@ -1089,6 +1089,19 @@
       "last_pushed_at": "2026-12-13T14:30:18.525Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:320": {
+      "kind": "problem",
+      "id": "320",
+      "title": "Calculate Perplexity for Language Models",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/320",
+      "path": "problems/0320-calculate-perplexity-for-language-models",
+      "first_solved_at": "2026-12-13T14:35:56.226Z",
+      "last_pushed_at": "2026-12-13T14:35:56.226Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
